@@ -1,7 +1,6 @@
 package h2d.svglite;
 
 import h2d.Graphics;
-import haxe.xml.Parser;
 
 using StringTools;
 
@@ -22,7 +21,7 @@ class SVGRenderer {
 
 	public function render(svgString:String, g:Graphics):Void {
 		strokes = [];
-		var xml = Parser.parse(svgString);
+		var xml = Xml.parse(svgString);
 		var svgTag = xml.firstElement();
 		handleSvgAttributes(svgTag);
 
