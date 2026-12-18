@@ -1,6 +1,5 @@
 import hxd.App;
-import hxd.res.Resource;
-import hx.heaps.svglite.SVGRenderer;
+import h2d.svglite.SVGRenderer;
 import h2d.Graphics;
 
 class Main extends App {
@@ -15,7 +14,7 @@ class Main extends App {
                     g.x = x % 1000;
                     g.y = Math.floor(x / 1000) * 50;
 
-                    var s = new SvgRenderer();
+                    var s = new SVGRenderer();
                     s.setUnitSize(5);
                     s.render(content, g);
                     g.scaleX = 1 / 5;
