@@ -2,7 +2,7 @@ import hxd.App;
 import h2d.svglite.SVGRenderer;
 import h2d.Graphics;
 
-class Main extends App {
+class SVGTest extends App {
     public override function init() {
         super.init();
 		hxd.Res.initEmbed();
