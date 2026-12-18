@@ -1,0 +1,7 @@
+{
+    "fs.convert": {
+        "svg": {
+            "convert": "remove"
+        }
+    }
+}
